@@ -5,12 +5,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#d85b83">
-  <title>Canım Anneme ❤️</title>
+  <title>Veli Bilgilendirme</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <section class="notice-screen" id="notice-screen">
+    <div class="notice-card">
+      <div class="notice-top">OKUL BİLGİLENDİRME</div>
+      <div class="notice-icon">📘</div>
+      <h1>Veli Bilgilendirme</h1>
+      <p>Değerli velimiz, görüntülemek için aşağıdaki butona dokunun.</p>
+      <button id="open-surprise" type="button">Duyuruyu Görüntüle</button>
+      <small>Bilgilendirme sayfası</small>
+    </div>
+  </section>
   <div class="sky-glow" aria-hidden="true"></div>
-  <main class="scene">
+  <main class="scene" id="surprise" hidden>
     <h1>Canım Anneme</h1>
     <div id="heart-area" aria-label="Atan pembe kalp ve etrafında parlayan yıldızlar"></div>
     <p class="message">İyi ki benim annemsin.</p>
