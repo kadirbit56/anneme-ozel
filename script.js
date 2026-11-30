@@ -144,3 +144,11 @@ function animate() {
 }
 
 animate();
+
+const noticeScreen = document.getElementById("notice-screen");
+const surprise = document.getElementById("surprise");
+document.getElementById("open-surprise").addEventListener("click", () => {
+  noticeScreen.hidden = true;
+  surprise.hidden = false;
+  document.body.style.overflow = "auto";
+});
